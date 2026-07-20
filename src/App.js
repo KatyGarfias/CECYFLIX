@@ -28,7 +28,7 @@ function App() {
     setPeliculasFiltradas([]);
 
     try {
-      const response = await fetch('http://localhost:4000/api/recomendaciones', {
+      const response = await fetch('https://recomendaciones-backend-ppcb.onrender.com/api/recomendaciones', {
         method: 'POST',
         headers: {
           'Content-Type': 'application/json',
